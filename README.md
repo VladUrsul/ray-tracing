@@ -205,7 +205,7 @@ MPI_Reduce(&end_time, &max_time, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
 ### Clonare și configurare
 
 ```bash
-git clone <url-repository>
+git clone https://github.com/VladUrsul/ray-tracing.git
 cd raytracing-mpi
 mkdir -p bin data/outputs/seq data/outputs/mpi results/plots
 ```
